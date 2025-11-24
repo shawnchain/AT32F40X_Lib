@@ -78,6 +78,12 @@ extern "C" {
 #define USBD_CDC_DESC_CONFIGURATION_STRING   "DRCC DVM Config"
 #define USBD_CDC_DESC_INTERFACE_STRING       "DRCC DVM Interface"
 
+#elif defined(DRCC_HS)
+#define USBD_CDC_DESC_MANUFACTURER_STRING    "DRCC"
+#define USBD_CDC_DESC_PRODUCT_STRING         "DRCC HS CDC"
+#define USBD_CDC_DESC_CONFIGURATION_STRING   "DRCC HS Config"
+#define USBD_CDC_DESC_INTERFACE_STRING       "DRCC HS Interface"
+
 #else
 #define USBD_CDC_DESC_MANUFACTURER_STRING    "Artery"
 #define USBD_CDC_DESC_PRODUCT_STRING         "AT32 Virtual Com Port  "
